@@ -31,16 +31,16 @@ Alongside research, I work as a **backend software engineer**, building reliable
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/Mario_Maze">Mario Maze RL</a></h3>
-      <p>Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.</p>
-    </td>
-    <td width="33%" valign="top">
       <h3><a href="https://github.com/Arshia-CE/ldm_mnist">Latent Diffusion on MNIST</a></h3>
       <p>From-scratch class-conditional latent diffusion with a VAE, cross-attention U-Net, and classifier-free guidance.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/crack-segmentation">Crack Segmentation</a></h3>
-      <p>Deep-learning-based pixel-level segmentation for automated infrastructure inspection.</p>
+      <h3><a href="https://github.com/Arshia-CE/persian_glow">Glow on Persian Digits</a></h3>
+      <p>Modular, from-scratch normalizing-flow implementation for generative modeling of Persian digits.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Arshia-CE/energy_based_models_MNIST">Energy-Based Models on MNIST</a></h3>
+      <p>Modular energy-based modeling with Langevin sampling, replay buffers, image generation, and inpainting.</p>
     </td>
   </tr>
   <tr>
@@ -49,12 +49,12 @@ Alongside research, I work as a **backend software engineer**, building reliable
       <p>Parameter-efficient image captioning with LoRA applied to a ViT-GPT2 architecture.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/FER-with-Triangulation">Facial Expression Recognition</a></h3>
-      <p>Facial-expression classification comparing raw images with Delaunay-triangulation landmark features.</p>
+      <h3><a href="https://github.com/Arshia-CE/crack-segmentation">Crack Segmentation</a></h3>
+      <p>Deep-learning-based pixel-level segmentation for automated infrastructure inspection.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/persian_glow">Glow on Persian Digits</a></h3>
-      <p>Modular, from-scratch normalizing-flow implementation for generative modeling of Persian digits.</p>
+      <h3><a href="https://github.com/Arshia-CE/FER-with-Triangulation">Facial Expression Recognition</a></h3>
+      <p>Facial-expression classification comparing raw images with Delaunay-triangulation landmark features.</p>
     </td>
   </tr>
 </table>
@@ -62,9 +62,9 @@ Alongside research, I work as a **backend software engineer**, building reliable
 <details>
 <summary><strong>More projects</strong></summary>
 
-- [**BERT Sequence Labeling**](https://github.com/Arshia-CE/bert-sequence-labelling) — BIO slot filling on ATIS, combining BERT with CRF and comparing it against an LLM.
-- [**Energy-Based Models on MNIST**](https://github.com/Arshia-CE/energy_based_models_MNIST) — Modular EBM training, Langevin sampling, replay buffers, generation, and inpainting.
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
+- [**Mario Maze RL**](https://github.com/Arshia-CE/Mario_Maze) — Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.
+- [**BERT Sequence Labeling**](https://github.com/Arshia-CE/bert-sequence-labelling) — BIO slot filling on ATIS, combining BERT with CRF and comparing it against an LLM.
 - [**Risk CPU**](https://github.com/Arshia-CE/Risk_CPU) — A RISC-like CPU designed in Verilog.
 - [**DualLang Compiler**](https://github.com/Arshia-CE/Basic_Compiler) — Compiler project with expressions, control flow, functions, and device communication.
 
