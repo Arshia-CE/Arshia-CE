@@ -60,7 +60,7 @@ Alongside research, I work as a **backend software engineer**, building reliable
 </table>
 
 <details>
-<summary><strong>More projects</strong></summary>
+<summary><img src="https://img.shields.io/badge/EXPLORE-MORE%20PROJECTS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore more projects" /></summary>
 
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
 - [**Mario Maze RL**](https://github.com/Arshia-CE/Mario_Maze) — Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.
@@ -90,8 +90,8 @@ Alongside research, I work as a **backend software engineer**, building reliable
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&icon_color=58A6FF&ring_color=58A6FF&include_all_commits=true&cache_seconds=1800" alt="Arshia's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&cache_seconds=1800" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&icon_color=58A6FF&ring_color=58A6FF&count_private=false&include_all_commits=true&cache_seconds=1800" alt="Arshia's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&count_private=false&cache_seconds=1800" alt="Top languages" />
 
 </div>
 
