@@ -2,9 +2,9 @@
 
 # Arshia Akbari Aleagha
 
-### Engineering ideas into intelligent systems
+### Vision guy · Computer vision & diffusion models
 
-**Reinforcement learning · Computer vision · Compilers · Digital design**
+**Seeing patterns, generating images, and exploring how intelligent systems work**
 
 📍 Frankfurt, Germany · [GitHub](https://github.com/Arshia-CE)
 
@@ -14,19 +14,22 @@
 
 ## A little about me
 
-I like building things that make computers think, see, and work at a lower level. My projects range from training agents to solve dynamic mazes to exploring facial-expression recognition, compiler design, and a simple CPU in Verilog.
+I’m a **vision guy** focused on machine vision and working with **diffusion models**. I’m interested in how machines understand visual information—and how generative models can create it.
 
-You'll find a mix of experiments and course projects here—each one a chance to learn a different part of the stack, from algorithms and software to hardware.
+My repositories include a computer-vision project on facial-expression recognition, alongside experiments in reinforcement learning, compiler design, and digital hardware.
 
-## Selected projects
+## Vision & machine learning
 
 | Project | What it explores |
 | --- | --- |
-| [**Dynamic Maze RL**](https://github.com/Arshia-CE/RL_FinalProject_40424624) | Value Iteration, Q-Learning, and SARSA agents navigating a key-and-gate maze, with an interactive game and reproducible experiments. |
 | [**Facial Expression Recognition**](https://github.com/Arshia-CE/FER-with-Triangulation) | Comparing image-based models with facial-landmark features built using Delaunay triangulation. |
-| [**Risk CPU**](https://github.com/Arshia-CE/Risk_CPU) | A simple CPU designed in Verilog. |
-| [**DualLang Compiler**](https://github.com/Arshia-CE/Basic_Compiler) | A compiler-design project for a language with expressions, control flow, functions, and device communication. |
-| [**Evolutionary Strategy Co-Design**](https://github.com/Arshia-CE/Evolutionary-Algorithm) | Exploring evolutionary optimization and hardware/software co-design with a knapsack benchmark. |
+| [**Dynamic Maze RL**](https://github.com/Arshia-CE/RL_FinalProject_40424624) | Value Iteration, Q-Learning, and SARSA agents navigating a key-and-gate maze, with an interactive game and reproducible experiments. |
+
+## More projects
+
+- [**Risk CPU**](https://github.com/Arshia-CE/Risk_CPU) — A simple CPU designed in Verilog.
+- [**DualLang Compiler**](https://github.com/Arshia-CE/Basic_Compiler) — A compiler-design project for a language with expressions, control flow, functions, and device communication.
+- [**Evolutionary Strategy Co-Design**](https://github.com/Arshia-CE/Evolutionary-Algorithm) — Exploring evolutionary optimization and hardware/software co-design with a knapsack benchmark.
 
 ## My toolkit
 
@@ -42,6 +45,6 @@ You'll find a mix of experiments and course projects here—each one a chance to
 
 <div align="center">
 
-*Curious by nature. Happy working from algorithms down to logic gates.*
+*Interested in the full visual pipeline: understanding images and generating them.*
 
 </div>
