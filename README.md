@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Arshia%20Akbari%20Aleagha&fontSize=42&fontAlignY=38&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn&color=0:0F2027,50:203A43,100:2C5364" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Arshia%20Akbari%20Aleagha&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn&color=0:0F2027,50:203A43,100:2C5364" />
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Leatye0AAAAJ)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arshia.alagha@gmail.com)
@@ -31,16 +31,16 @@ Alongside research, I work as a **backend software engineer**, building reliable
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/Federated-Learning">Federated Face Verification</a></h3>
-      <p>Privacy-preserving face verification with federated learning and margin-softmax embeddings.</p>
-    </td>
-    <td width="33%" valign="top">
       <h3><a href="https://github.com/Arshia-CE/ldm_mnist">Latent Diffusion on MNIST</a></h3>
       <p>From-scratch class-conditional latent diffusion with a VAE, cross-attention U-Net, and classifier-free guidance.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/crack-segmentation">Crack Segmentation</a></h3>
-      <p>Deep-learning-based pixel-level segmentation for automated infrastructure inspection.</p>
+      <h3><a href="https://github.com/Arshia-CE/persian_glow">Glow on Persian Digits</a></h3>
+      <p>Modular, from-scratch normalizing-flow implementation for generative modeling of Persian digits.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Arshia-CE/energy_based_models_MNIST">Energy-Based Models on MNIST</a></h3>
+      <p>Modular energy-based modeling with Langevin sampling, replay buffers, image generation, and inpainting.</p>
     </td>
   </tr>
   <tr>
@@ -49,12 +49,12 @@ Alongside research, I work as a **backend software engineer**, building reliable
       <p>Parameter-efficient image captioning with LoRA applied to a ViT-GPT2 architecture.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/FER-with-Triangulation">Facial Expression Recognition</a></h3>
-      <p>Facial-expression classification comparing raw images with Delaunay-triangulation landmark features.</p>
+      <h3><a href="https://github.com/Arshia-CE/crack-segmentation">Crack Segmentation</a></h3>
+      <p>Deep-learning-based pixel-level segmentation for automated infrastructure inspection.</p>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/persian_glow">Glow on Persian Digits</a></h3>
-      <p>Modular, from-scratch normalizing-flow implementation for generative modeling of Persian digits.</p>
+      <h3><a href="https://github.com/Arshia-CE/FER-with-Triangulation">Facial Expression Recognition</a></h3>
+      <p>Facial-expression classification comparing raw images with Delaunay-triangulation landmark features.</p>
     </td>
   </tr>
 </table>
@@ -62,10 +62,9 @@ Alongside research, I work as a **backend software engineer**, building reliable
 <details>
 <summary><strong>More projects</strong></summary>
 
-- [**BERT Sequence Labeling**](https://github.com/Arshia-CE/bert-sequence-labelling) — BIO slot filling on ATIS, combining BERT with CRF and comparing it against an LLM.
-- [**Energy-Based Models on MNIST**](https://github.com/Arshia-CE/energy_based_models_MNIST) — Modular EBM training, Langevin sampling, replay buffers, generation, and inpainting.
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
-- [**Dynamic Maze RL**](https://github.com/Arshia-CE/RL_FinalProject_40424624) — Reinforcement-learning agents in an interactive maze environment.
+- [**Mario Maze RL**](https://github.com/Arshia-CE/Mario_Maze) — Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.
+- [**BERT Sequence Labeling**](https://github.com/Arshia-CE/bert-sequence-labelling) — BIO slot filling on ATIS, combining BERT with CRF and comparing it against an LLM.
 - [**Risk CPU**](https://github.com/Arshia-CE/Risk_CPU) — A RISC-like CPU designed in Verilog.
 - [**DualLang Compiler**](https://github.com/Arshia-CE/Basic_Compiler) — Compiler project with expressions, control flow, functions, and device communication.
 
@@ -91,8 +90,8 @@ Alongside research, I work as a **backend software engineer**, building reliable
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent" alt="Arshia's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&icon_color=58A6FF&ring_color=58A6FF&include_all_commits=true&cache_seconds=1800" alt="Arshia's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&cache_seconds=1800" alt="Top languages" />
 
 </div>
 
