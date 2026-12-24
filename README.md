@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Arshia%20Akbari%20Aleagha&fontSize=42&fontAlignY=38&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn&color=0:0F2027,50:203A43,100:2C5364" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Arshia%20Akbari%20Aleagha&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn&color=0:0F2027,50:203A43,100:2C5364" />
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Leatye0AAAAJ)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arshia.alagha@gmail.com)
@@ -91,8 +91,8 @@ Alongside research, I work as a **backend software engineer**, building reliable
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent" alt="Arshia's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Arshia-CE&show_icons=true&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&icon_color=58A6FF&ring_color=58A6FF&include_all_commits=true&cache_seconds=1800" alt="Arshia's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arshia-CE&layout=compact&hide_border=true&theme=transparent&title_color=FFFFFF&text_color=FFFFFF&cache_seconds=1800" alt="Top languages" />
 
 </div>
 
