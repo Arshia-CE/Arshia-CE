@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Arshia%20Akbari%20Aleagha&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=18&descAlignY=58&animation=fadeIn&color=0:0F2027,50:203A43,100:2C5364" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&text=Arshia%20Akbari%20Aleagha&font=Montserrat&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=Gaussian%20Splatting%20%E2%80%A2%20Diffusion%20Models%20%E2%80%A2%20Computer%20Vision&descSize=19&descAlignY=60&animation=twinkling&color=0:0B1026,50:123F67,100:176B87&stroke=36D1DC&strokeWidth=1" />
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Leatye0AAAAJ)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arshia.alagha@gmail.com)
@@ -60,7 +60,7 @@ Alongside research, I work as a **backend software engineer**, building reliable
 </table>
 
 <details>
-<summary><strong>🚀 Explore more projects — click to expand</strong></summary>
+<summary><strong>📂 More projects — click to expand</strong></summary>
 
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
 - [**Mario Maze RL**](https://github.com/Arshia-CE/Mario_Maze) — Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.
