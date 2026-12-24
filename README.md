@@ -2,11 +2,11 @@
 
 # Arshia Akbari Aleagha
 
-### Vision guy · Computer vision & diffusion models
+### Computer vision & diffusion models
 
 **Seeing patterns, generating images, and exploring how intelligent systems work**
 
-📍 Frankfurt, Germany · [GitHub](https://github.com/Arshia-CE)
+[GitHub](https://github.com/Arshia-CE)
 
 </div>
 
