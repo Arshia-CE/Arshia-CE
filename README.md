@@ -60,7 +60,7 @@ Alongside research, I work as a **backend software engineer**, building reliable
 </table>
 
 <details>
-<summary><img src="https://img.shields.io/badge/EXPLORE-MORE%20PROJECTS-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Explore more projects" /></summary>
+<summary><strong>🚀 Explore more projects — click to expand</strong></summary>
 
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
 - [**Mario Maze RL**](https://github.com/Arshia-CE/Mario_Maze) — Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.
