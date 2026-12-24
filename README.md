@@ -31,8 +31,8 @@ Alongside research, I work as a **backend software engineer**, building reliable
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/Arshia-CE/Federated-Learning">Federated Face Verification</a></h3>
-      <p>Privacy-preserving face verification with federated learning and margin-softmax embeddings.</p>
+      <h3><a href="https://github.com/Arshia-CE/Mario_Maze">Mario Maze RL</a></h3>
+      <p>Interactive dynamic-maze game with Value Iteration, Q-Learning, SARSA(&lambda;), and an animated GUI.</p>
     </td>
     <td width="33%" valign="top">
       <h3><a href="https://github.com/Arshia-CE/ldm_mnist">Latent Diffusion on MNIST</a></h3>
@@ -65,7 +65,6 @@ Alongside research, I work as a **backend software engineer**, building reliable
 - [**BERT Sequence Labeling**](https://github.com/Arshia-CE/bert-sequence-labelling) — BIO slot filling on ATIS, combining BERT with CRF and comparing it against an LLM.
 - [**Energy-Based Models on MNIST**](https://github.com/Arshia-CE/energy_based_models_MNIST) — Modular EBM training, Langevin sampling, replay buffers, generation, and inpainting.
 - [**Manifold Learning**](https://github.com/Arshia-CE/Manifold_Learning) — Comparative dimensionality reduction on high-dimensional data.
-- [**Dynamic Maze RL**](https://github.com/Arshia-CE/RL_FinalProject_40424624) — Reinforcement-learning agents in an interactive maze environment.
 - [**Risk CPU**](https://github.com/Arshia-CE/Risk_CPU) — A RISC-like CPU designed in Verilog.
 - [**DualLang Compiler**](https://github.com/Arshia-CE/Basic_Compiler) — Compiler project with expressions, control flow, functions, and device communication.
 
